@@ -4,7 +4,7 @@
 
 <p align="center">**Diagnóstico de visibilidade em IA, medido antes do conselho.**<br>**A equipe do cliente implementa. A revisão confere o que mudou.**</p>
 
-<p align="center">[English](profile-README.md) · **Português** · [Español](profile-README.es.md)</p>
+<p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="profile-README.es.md">Español</a></p>
 
 | Projeto | O que faz | Estado |
 |---|---|---|
