@@ -17,3 +17,7 @@ Liderada por Camillo Dantas, autor de *SEO para Inteligências Artificiais*. Ele
 ## Use agora
 
 Rode o checker gratuito em https://checker.camillodantas.com com uma URL pública. Os repositórios abaixo trazem o código e o método. Cada um roda offline a partir de um clone.
+
+---
+
+Criado por [Camillo Dantas](https://github.com/camillodantas), especialista em SEO para IA e CEO da Success Makers. [camillodantas.com](https://camillodantas.com)

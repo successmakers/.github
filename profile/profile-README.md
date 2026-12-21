@@ -16,4 +16,8 @@ Led by Camillo Dantas, author of *SEO para Inteligências Artificiais*. He creat
 
 ## Use it now
 
-Run the free checker at https://checker.camillodantas.com with a public URL. The repositories below hold the tools and methods in the open.
+Run the free checker at https://checker.camillodantas.com with a public URL. The repositories below hold the code and the method. Each one runs offline from a clone.
+
+---
+
+Created by [Camillo Dantas](https://github.com/camillodantas), SEO for AI specialist and CEO of Success Makers. [camillodantas.com](https://camillodantas.com)
