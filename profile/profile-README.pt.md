@@ -2,7 +2,7 @@
 
 <h1 align="center">Success Makers</h1>
 
-<p align="center">**Diagnóstico de visibilidade em IA, medido antes do conselho.**<br>**A equipe do cliente implementa. A revisão confere o que mudou.**</p>
+<p align="center"><strong>Diagnóstico de visibilidade em IA, medido antes do conselho.</strong><br><strong>A equipe do cliente implementa. A revisão confere o que mudou.</strong></p>
 
 <p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="profile-README.es.md">Español</a></p>
 
