@@ -16,4 +16,4 @@ Led by Camillo Dantas, author of *SEO para Inteligências Artificiais*. He creat
 
 ## Use it now
 
-Run the free checker at https://checker.camillodantas.com with a public URL. The repositories below show the tools and methods in the open.
+Run the free checker at https://checker.camillodantas.com with a public URL. The repositories below hold the tools and methods in the open.
