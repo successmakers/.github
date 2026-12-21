@@ -4,7 +4,7 @@
 
 <p align="center">**AI visibility diagnostics, measured before advice.**<br>**The client team implements. Review sessions check what changed.**</p>
 
-<p align="center">**English** · [Português](profile-README.pt.md) · [Español](profile-README.es.md)</p>
+<p align="center"><strong>English</strong> · <a href="profile-README.pt.md">Português</a> · <a href="profile-README.es.md">Español</a></p>
 
 | Project | What it does | State |
 |---|---|---|
@@ -16,4 +16,4 @@ Led by Camillo Dantas, author of *SEO para Inteligências Artificiais*. He creat
 
 ## Use it now
 
-Run the free checker at https://checker.camillodantas.com with a public URL. The repositories below hold the code and the method. Each one runs offline from a clone.
+Run the free checker at https://checker.camillodantas.com with a public URL. The repositories below show the tools and methods in the open.
