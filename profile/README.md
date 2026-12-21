@@ -2,7 +2,7 @@
 
 <h1 align="center">Success Makers</h1>
 
-<p align="center">**AI visibility diagnostics, measured before advice.**<br>**The client team implements. Review sessions check what changed.**</p>
+<p align="center"><strong>AI visibility diagnostics, measured before advice.</strong><br><strong>The client team implements. Review sessions check what changed.</strong></p>
 
 <p align="center"><strong>English</strong> · <a href="profile-README.pt.md">Português</a> · <a href="profile-README.es.md">Español</a></p>
 
